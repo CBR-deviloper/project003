@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Грош — учись копить и зарабатывать</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Onest:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="phone">
+      <div id="language"></div>
+      <main id="app"></main>
+      <nav id="nav" aria-label="Разделы"></nav>
+      <button id="manager-fab" class="manager-fab" type="button" data-a="openChat" data-t="wallet"
+        aria-label="Написать менеджеру" title="Написать менеджеру" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.8A2.8 2.8 0 0 1 7.8 2h2.1a1.8 1.8 0 0 1 1.75 1.38l.7 2.8a1.8 1.8 0 0 1-.9 2l-1.5.86a14.2 14.2 0 0 0 5 5l.86-1.5a1.8 1.8 0 0 1 2-.9l2.8.7A1.8 1.8 0 0 1 22 14.1v2.1A2.8 2.8 0 0 1 19.2 19C10.8 19 5 13.2 5 4.8Z"/></svg>
+      </button>
+      <div id="fx" aria-live="polite"></div>
+    </div>
+
+    <!-- Порядок важен: каждый файл использует то, что объявлено выше -->
+    <script src="js/data.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/cloud.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/screens/start.js"></script>
+    <script src="js/screens/home.js"></script>
+    <script src="js/screens/savings.js"></script>
+    <script src="js/screens/projects.js"></script>
+    <script src="js/screens/earn.js"></script>
+    <script src="js/screens/portfolio.js"></script>
+    <script src="js/screens/learn.js"></script>
+    <script src="js/screens/chat.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/actions.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

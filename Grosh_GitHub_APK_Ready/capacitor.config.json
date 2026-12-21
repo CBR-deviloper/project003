@@ -1,0 +1,10 @@
+{
+  "appId": "com.grosh.app",
+  "appName": "Грош",
+  "webDir": "web",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
